@@ -1,4 +1,4 @@
-.open-sans-Normal {
+.open-sans-normal {
   font-family: "Open Sans", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
@@ -6,45 +6,49 @@
     "wdth" 100;
 }
 
-/* Shared Item */
-.primary-font-color{
+/* Shared section */
+.orange-color{
     color: #FD6E0A;
 }
 .dark-2{
     color: #474747;
 }
-.btn-primary{
-    background-color: #FD6E0A;
+.btn-primay{
     padding: 18px 35px;
+    background-color: #FD6E0A;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
     font-size: 20px;
     font-weight: bold;
-    color: #FFFFFF;
-    border-radius: 5px;
-    border: 1px solid #FFFFFF;
+}
+
+nav h3{
+    font-weight: 900;
+    font-size: 45px;
+}
+
+nav ul li {
+    list-style: none;
+    font-size: 20px;
+}
+
+nav li a{
+    text-decoration: none;
+    color: black;
+    margin-right: 50px;
 }
 
 nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 50px 200px;
-}
-.title-font{
-    font-size: 45px;
-    font-weight: 800;
 }
 
-nav ul {
+.head-section-title{
+    margin: 50px 220px;
+}
+.catagory-section{
     display: flex;
     align-items: center;
-    
-}
-
-nav ul li {
-    list-style: none;
-    margin-right: 51px;
-    font-size: 20px;
-}
-nav li a{
-    text-decoration: none;
 }
