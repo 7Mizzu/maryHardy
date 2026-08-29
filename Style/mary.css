@@ -52,3 +52,33 @@ nav{
     display: flex;
     align-items: center;
 }
+.banner{
+    display: flex;
+    justify-content: space-between;
+    margin: 0 38px 0 220px;
+}
+.banner-container{
+    max-width: 585px;
+}
+.banner-img{
+    width: 584px;
+    height: 676px;
+}
+.banner-gretings{
+    font-weight: 700;
+    font-size: 45px;
+}
+.banner-title{
+    font-weight: 900;
+    font-size: 85px;
+}
+
+.banner-des{
+    margin-bottom: 40px;
+}
+
+header{
+    background-image: url('../images/developer.png'), url('../images/header_bg.png');
+    background-position: top left, right bottom;
+    background-repeat: no-repeat;
+}
